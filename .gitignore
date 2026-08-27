@@ -1,0 +1,14 @@
+# Internal design spec - not part of the public repo
+DESIGN.md
+
+# Dev-only test data (local harnesses only)
+mockdata/
+
+# Built release zips - published as GitHub Release assets
+release/
+*.zip
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/

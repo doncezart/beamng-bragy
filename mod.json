@@ -1,0 +1,28 @@
+{
+  "id": "bragy_drag_timer",
+  "name": "bragy — Drag Timing Counter",
+  "description": "Dragy-inspired drag timing HUD for BeamNG.drive: big run timer with speed/distance split strips, launch-light Christmas tree, speed & g-force rings, driver card and inclinometer. Modular 5-component overlay with a full settings menu.",
+  "author": "doncezar",
+  "version": "1.0.0",
+  "type": "UI",
+  "icon": "bragy.png",
+  "tags": [
+    "ui",
+    "hud",
+    "dashboard",
+    "timer",
+    "drag",
+    "launch",
+    "speed"
+  ],
+  "gameversion": "0.39",
+  "license": "CC BY-NC-SA 4.0",
+  "keywords": [
+    "drag",
+    "dragy",
+    "timer",
+    "launch light",
+    "quarter mile",
+    "reaction time"
+  ]
+}
