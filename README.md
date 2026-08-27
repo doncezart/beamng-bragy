@@ -8,10 +8,13 @@
 </p>
 
 <p align="center">
+  <img src="https://i.imgur.com/uuYrusH.jpeg" width="560" style="border-radius:8px;" alt="bragy showcase" />
+</p>
+
+<p align="center">
   <a href="https://youtu.be/kK3CqryxFGA">
-    <img src="https://i.ytimg.com/vi/kK3CqryxFGA/hqdefault.jpg" width="420" alt="▶ Showcase - BeamNG bragy &amp; SubtleUI Showcase" />
-  </a><br>
-  <sub>▶ <a href="https://youtu.be/kK3CqryxFGA">Watch the showcase</a></sub>
+    <img src="assets/showcase.jpg" width="560" style="border-radius:8px;" alt="▶ Watch the showcase on YouTube" />
+  </a>
 </p>
 
 A modular drag-timing overlay for **BeamNG.drive**: a big run timer, speed &
