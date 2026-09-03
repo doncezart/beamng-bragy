@@ -4,7 +4,7 @@
   "types": [
     "ui.apps.categories.vehicle_info"
   ],
-  "description": "Dragy-inspired drag timing HUD: big run timer with speed/distance split strips, launch-light tree, speed & g-force rings, driver card and inclinometer. Modular 5-component overlay, fully configurable.",
+  "description": "Dragy-inspired drag timing HUD: big run timer with speed/distance split strips, launch-light tree, speed & g-force rings, driver card and inclinometer. Modular overlay, fully configurable - the run timer is always on (it hosts the settings).",
   "css": {
     "top": "0px",
     "left": "0px",
@@ -13,7 +13,7 @@
   },
   "preserveAspectRatio": true,
   "author": "beamngui",
-  "version": "1.0",
+  "version": "1.0.1",
   "directive": "bragy",
   "vue": true,
   "category": "Dashboard",

@@ -49,7 +49,12 @@ export function loadSettings() {
     if (["auto", "metric", "imperial"].includes(s.unitsMode)) settings.unitsMode = s.unitsMode
     if (typeof s.username === "string") settings.username = s.username
     if (typeof s.dualUnits === "boolean") settings.dualUnits = s.dualUnits
-    if (s.visible && typeof s.visible === "object") Object.assign(settings.visible, s.visible)
+    if (s.visible && typeof s.visible === "object") {
+      Object.assign(settings.visible, s.visible)
+      // The timer is always on (it hosts the settings menu), so ignore any
+      // stored value that tried to turn it off.
+      settings.visible.timer = true
+    }
     // Fields whose defaults changed at v2 (enabled set, stop-at, max ranges)
     // are only honored from saves that already knew them.
     if (fresh) {

@@ -220,7 +220,6 @@ const UNIT_OPTIONS = [
   { key: "imperial", label: "Imperial" },
 ]
 const COMP_OPTIONS = [
-  { key: "timer", label: "Timer" },
   { key: "speed", label: "Speed" },
   { key: "gforce", label: "G-force" },
   { key: "driver", label: "Driver card" },

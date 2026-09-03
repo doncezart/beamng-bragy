@@ -41,7 +41,7 @@ real **Dragy** GPS timer.
 | 📊 **Split strips** | standing (0–100, 0–200, 0–300 km/h…), in-gear splits (60–100…), distance (60 ft → 1 mi), rolling starts - each with <b>time + trap speed</b> |
 | 📐 **Inclinometer** | pitch / grade readout |
 | 🪪 **Driver card** | your name + vehicle + thumbnail |
-| 🧩 **Modular** | show / hide any component |
+| 🧩 **Modular** | show / hide any component (the run timer is always on — it hosts the settings menu) |
 
 ## Install
 
@@ -90,7 +90,7 @@ Open via the **bragy logo**. All settings persist in `localStorage` (`bragy.sett
 |---|---|
 | **Launch mode** | Automatic / Launch light |
 | **Units** | Game / Metric / Imperial (+ *show both*, km/h + mph) |
-| **Components** | Timer, Speed, G-force, Driver card, Inclinometer |
+| **Components** | Speed, G-force, Driver card, Inclinometer (run timer is always on) |
 | **Timers** | any speed / distance / rolling split, on or off |
 | **Stop timer** | which marker ends the run (default **1/4 mi**) |
 | **Max range** | speed / g-force / incline full-scale |
@@ -99,7 +99,8 @@ Open via the **bragy logo**. All settings persist in `localStorage` (`bragy.sett
 ## Architecture
 
 5 independent components, each a self-contained Vue SFC that subscribes to its
-own streams - so you can show only what you want.
+own streams - so you can show only what you want. The **run timer** (main box +
+settings menu) is always shown; the other four can be toggled.
 
 ```
 ui/modules/apps/bragy/

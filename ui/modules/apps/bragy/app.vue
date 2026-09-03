@@ -1,7 +1,7 @@
 <template>
   <div class="bragy-root">
     <DriverCard v-if="settings.visible.driver" />
-    <MainTimer v-if="settings.visible.timer" />
+    <MainTimer />
     <SpeedRing v-if="settings.visible.speed" />
     <GForceRing v-if="settings.visible.gforce" />
     <InclineRing v-if="settings.visible.incline" />
